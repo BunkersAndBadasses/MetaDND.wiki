@@ -13,4 +13,6 @@ Welcome to the MetaDND wiki!
 ![Imgur](http://i.imgur.com/PSMHZiB.png)  
 7. Add the SWT Project as a dependency to MetaDND  
 ![Imgur](http://i.imgur.com/wJgHYoo.png)  
-8. Run as a Java Application!
+8. Run as a Java Application!  
+9. To commit to the project, right-click the project in the Explorer, under Team select Commit  
+![Imgur](http://i.imgur.com/62T086Z.png)
