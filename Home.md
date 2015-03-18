@@ -8,4 +8,9 @@ Welcome to the MetaDND wiki!
 ![Imgur](http://i.imgur.com/iYHm5s9.png?2)  
 4. Download the corresponding SWT Library for your OS and JRE from [SWT Library Downloads](http://download.eclipse.org/eclipse/downloads/drops4/R-4.4.2-201502041700/#SWT)  
 5. Import the SWT Zip file into your workspace  
-![Imgur](http://i.imgur.com/nNTGRAf.png?1) ![Imgur](http://i.imgur.com/ymrr3Ha.png?1)
+![Imgur](http://i.imgur.com/nNTGRAf.png?1) ![Imgur](http://i.imgur.com/ymrr3Ha.png?1)  
+6. Configure the project Build Path  
+![Imgur](http://i.imgur.com/PSMHZiB.png)  
+7. Add the SWT Project as a dependency to MetaDND  
+![Imgur](http://i.imgur.com/wJgHYoo.png)  
+8. Run as a Java Application!
