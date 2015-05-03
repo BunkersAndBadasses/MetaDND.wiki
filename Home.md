@@ -1,5 +1,5 @@
 Welcome to the MetaDND wiki!
-
+<!---
 # Getting Started
 1. Install Eclipse
 2. Install EGit from the Eclipse Marketplace.  
@@ -16,3 +16,4 @@ Welcome to the MetaDND wiki!
 8. Run as a Java Application  
 9. To commit to the project, right-click the project in the Explorer, under Team select Commit  
 ![Imgur](http://i.imgur.com/62T086Z.png)
+-->
